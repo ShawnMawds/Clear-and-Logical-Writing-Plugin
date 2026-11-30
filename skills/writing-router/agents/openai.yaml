@@ -1,0 +1,5 @@
+interface:
+  display_name: Writing router
+  short_description: Choose the relevant writing or explanation skills for the deliverable the user requested.
+policy:
+  allow_implicit_invocation: true

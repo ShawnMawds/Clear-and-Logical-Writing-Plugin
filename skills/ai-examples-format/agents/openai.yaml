@@ -1,0 +1,5 @@
+interface:
+  display_name: "Formatting and markup"
+  short_description: "Use for excessive formatting, broken wiki syntax, pasted interface tokens, or layout that obscures the document."
+policy:
+  allow_implicit_invocation: false

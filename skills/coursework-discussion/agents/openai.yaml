@@ -1,0 +1,5 @@
+interface:
+  display_name: Course discussion post
+  short_description: Answer the prompt under the rubric and contribute a specific point the class can discuss.
+policy:
+  allow_implicit_invocation: false

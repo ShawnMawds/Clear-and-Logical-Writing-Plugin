@@ -1,0 +1,6 @@
+interface:
+  display_name: Decision memo
+  short_description: Prepare the decision authority to act on a defined choice using relevant criteria, evidence, and recommendation
+    when requested.
+policy:
+  allow_implicit_invocation: false

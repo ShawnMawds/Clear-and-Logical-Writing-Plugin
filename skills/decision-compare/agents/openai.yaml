@@ -1,0 +1,5 @@
+interface:
+  display_name: Compare alternatives
+  short_description: Evaluate viable choices against common criteria without making an unrequested choice.
+policy:
+  allow_implicit_invocation: false

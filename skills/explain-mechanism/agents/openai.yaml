@@ -1,0 +1,5 @@
+interface:
+  display_name: Mechanism
+  short_description: Follow changes of state and the action or condition responsible for each change.
+policy:
+  allow_implicit_invocation: false

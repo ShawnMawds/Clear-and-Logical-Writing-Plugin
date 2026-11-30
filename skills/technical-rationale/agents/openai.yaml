@@ -1,0 +1,5 @@
+interface:
+  display_name: Design rationale
+  short_description: Document a design choice and the constraints, alternatives, and consequences explaining it.
+policy:
+  allow_implicit_invocation: false

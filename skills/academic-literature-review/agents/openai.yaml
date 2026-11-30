@@ -1,0 +1,5 @@
+interface:
+  display_name: Literature review
+  short_description: Organize sources around the scholarly question or debate and show how their findings relate.
+policy:
+  allow_implicit_invocation: false

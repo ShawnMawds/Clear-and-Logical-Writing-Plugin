@@ -1,0 +1,5 @@
+interface:
+  display_name: Synthesize sources
+  short_description: Bring findings from several sources together around a question while preserving attribution and scope.
+policy:
+  allow_implicit_invocation: false

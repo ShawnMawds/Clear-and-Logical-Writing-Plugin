@@ -1,0 +1,5 @@
+interface:
+  display_name: Tables
+  short_description: Build and revise tables for exact lookup and comparison.
+policy:
+  allow_implicit_invocation: false

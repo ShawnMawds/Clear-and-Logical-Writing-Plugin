@@ -1,0 +1,5 @@
+interface:
+  display_name: Slide text
+  short_description: Select each slide's central message and evidence the audience needs to see.
+policy:
+  allow_implicit_invocation: false

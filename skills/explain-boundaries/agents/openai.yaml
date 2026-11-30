@@ -1,0 +1,5 @@
+interface:
+  display_name: Distinctions and boundaries
+  short_description: Distinguish neighboring concepts or identify the condition under which a claim stops applying.
+policy:
+  allow_implicit_invocation: false

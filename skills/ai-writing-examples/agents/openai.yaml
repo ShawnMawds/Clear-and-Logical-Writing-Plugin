@@ -1,0 +1,5 @@
+interface:
+  display_name: "AI writing examples"
+  short_description: "Route requests for examples of weak AI writing, passage reviews, and questions about how to interpret suspected authorship cues."
+policy:
+  allow_implicit_invocation: false

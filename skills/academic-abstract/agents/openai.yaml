@@ -1,0 +1,6 @@
+interface:
+  display_name: Abstract
+  short_description: Compress the study's problem, method, supported findings, and contribution for a reader who has not opened
+    the paper.
+policy:
+  allow_implicit_invocation: false

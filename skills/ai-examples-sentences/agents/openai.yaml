@@ -1,0 +1,5 @@
+interface:
+  display_name: "Word choice and sentence patterns"
+  short_description: "Use when the wording sounds repetitive, artificially emphatic, or more complicated than its claim."
+policy:
+  allow_implicit_invocation: false

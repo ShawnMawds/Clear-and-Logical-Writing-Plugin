@@ -1,0 +1,5 @@
+interface:
+  display_name: Conclusion
+  short_description: State what the study establishes within its scope and the implications supported by that result.
+policy:
+  allow_implicit_invocation: false

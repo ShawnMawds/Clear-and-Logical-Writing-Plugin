@@ -1,0 +1,5 @@
+interface:
+  display_name: Figures and Diagrams
+  short_description: Explain workflows, structures, and visible features in figures.
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: Research proposal
+  short_description: Connect the unresolved question to a practicable study plan and the evidence that plan could produce.
+policy:
+  allow_implicit_invocation: false

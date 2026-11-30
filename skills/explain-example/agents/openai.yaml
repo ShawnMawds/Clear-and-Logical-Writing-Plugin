@@ -1,0 +1,5 @@
+interface:
+  display_name: Worked example
+  short_description: Carry one case through the rule or mechanism; keep the example consistent across the explanation.
+policy:
+  allow_implicit_invocation: false

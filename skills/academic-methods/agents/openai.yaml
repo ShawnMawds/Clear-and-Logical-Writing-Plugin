@@ -1,0 +1,6 @@
+interface:
+  display_name: Methods
+  short_description: Explain how the research was conducted or will be conducted, including choices needed to interpret the
+    evidence.
+policy:
+  allow_implicit_invocation: false

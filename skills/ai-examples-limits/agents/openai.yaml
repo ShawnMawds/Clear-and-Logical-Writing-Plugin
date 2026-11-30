@@ -1,0 +1,5 @@
+interface:
+  display_name: "False positives and historical indicators"
+  short_description: "Use when asked whether AI wrote a text, when a cue has innocent explanations, or when assessing an older example."
+policy:
+  allow_implicit_invocation: false

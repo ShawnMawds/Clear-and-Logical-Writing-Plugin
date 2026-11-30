@@ -1,0 +1,6 @@
+interface:
+  display_name: Documentation
+  short_description: Produce user or developer documentation; use procedure, tutorial, reference, or explanation according
+    to the reader's task.
+policy:
+  allow_implicit_invocation: false

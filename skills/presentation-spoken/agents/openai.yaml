@@ -1,0 +1,5 @@
+interface:
+  display_name: Spoken explanation
+  short_description: Develop language a listener can follow on first hearing, with necessary definitions and audible transitions.
+policy:
+  allow_implicit_invocation: false

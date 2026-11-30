@@ -1,0 +1,5 @@
+interface:
+  display_name: Email or correspondence
+  short_description: Draft for a named or inferable recipient, with enough background for the purpose and any requested action.
+policy:
+  allow_implicit_invocation: false

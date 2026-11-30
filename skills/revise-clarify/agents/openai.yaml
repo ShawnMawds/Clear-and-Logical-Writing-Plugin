@@ -1,0 +1,5 @@
+interface:
+  display_name: Clarify or reorganize
+  short_description: Repair ambiguous references, displaced context, or reasoning order in an existing passage.
+policy:
+  allow_implicit_invocation: false

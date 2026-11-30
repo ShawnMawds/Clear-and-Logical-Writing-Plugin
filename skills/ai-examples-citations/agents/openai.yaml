@@ -1,0 +1,5 @@
+interface:
+  display_name: "Citation and link verification"
+  short_description: "Use for doubtful references, footnotes, identifiers, tracking links or claims with an uncertain source."
+policy:
+  allow_implicit_invocation: false

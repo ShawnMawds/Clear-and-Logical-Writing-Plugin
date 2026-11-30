@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reader, prompt residue, and placeholders"
+  short_description: "Use when the text addresses its editor, comments on its own creation, speculates about unavailable sources, or contains unfinished template fields."
+policy:
+  allow_implicit_invocation: false

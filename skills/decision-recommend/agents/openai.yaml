@@ -1,0 +1,5 @@
+interface:
+  display_name: Recommend an option
+  short_description: Make a choice against the user's criteria, explain the decisive tradeoff, and identify material uncertainty.
+policy:
+  allow_implicit_invocation: false

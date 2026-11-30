@@ -1,0 +1,5 @@
+interface:
+  display_name: Suggest
+  short_description: Recommend skills for this task and let the user choose the combination before drafting.
+policy:
+  allow_implicit_invocation: false

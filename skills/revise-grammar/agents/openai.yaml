@@ -1,0 +1,6 @@
+interface:
+  display_name: Grammar only
+  short_description: Correct grammatical errors in supplied language while preserving vocabulary, argument, and voice within
+    the user's scope.
+policy:
+  allow_implicit_invocation: false

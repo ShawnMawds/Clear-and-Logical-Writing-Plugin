@@ -1,0 +1,5 @@
+interface:
+  display_name: Hand off to another person
+  short_description: Give a new contributor the context, materials, decisions, and open responsibilities they need to continue.
+policy:
+  allow_implicit_invocation: false

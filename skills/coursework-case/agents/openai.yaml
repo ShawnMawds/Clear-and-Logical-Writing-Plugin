@@ -1,0 +1,5 @@
+interface:
+  display_name: Case analysis
+  short_description: Apply the relevant framework to facts from a bounded case; show why those facts meet or fail a criterion.
+policy:
+  allow_implicit_invocation: false

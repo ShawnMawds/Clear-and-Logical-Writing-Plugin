@@ -1,0 +1,5 @@
+interface:
+  display_name: Procedure
+  short_description: Guide the reader through a defined task with actions in execution order and a recognizable result.
+policy:
+  allow_implicit_invocation: false

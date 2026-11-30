@@ -1,0 +1,5 @@
+interface:
+  display_name: Speaker notes
+  short_description: Support delivery with details, transitions, or cues linked to individual slides.
+policy:
+  allow_implicit_invocation: false

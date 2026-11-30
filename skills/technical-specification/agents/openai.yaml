@@ -1,0 +1,5 @@
+interface:
+  display_name: Specification
+  short_description: Express required system behavior precisely, with conditions, scope, and observable criteria where supported.
+policy:
+  allow_implicit_invocation: false

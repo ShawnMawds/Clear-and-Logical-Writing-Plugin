@@ -1,0 +1,6 @@
+interface:
+  display_name: Shared Writing
+  short_description: Use alone for a straightforward answer. Also read this skill once for prose delivered through any other
+    route.
+policy:
+  allow_implicit_invocation: false

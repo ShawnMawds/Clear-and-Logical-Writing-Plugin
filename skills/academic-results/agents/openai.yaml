@@ -1,0 +1,5 @@
+interface:
+  display_name: Results
+  short_description: Report the observations that answer the research questions and anchor them to the supplied evidence.
+policy:
+  allow_implicit_invocation: false

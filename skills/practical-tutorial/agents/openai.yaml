@@ -1,0 +1,5 @@
+interface:
+  display_name: Tutorial
+  short_description: Teach through a guided exercise whose steps each contribute to a stated learning goal.
+policy:
+  allow_implicit_invocation: false

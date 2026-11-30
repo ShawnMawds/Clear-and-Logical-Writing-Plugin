@@ -1,0 +1,5 @@
+interface:
+  display_name: Tables, Charts, and Figures
+  short_description: Choose one or more visual formats for the reader’s task.
+policy:
+  allow_implicit_invocation: false

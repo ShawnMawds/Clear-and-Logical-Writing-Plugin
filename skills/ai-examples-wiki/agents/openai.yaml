@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wikipedia comments, summaries, and drafts"
+  short_description: "Use for Wikipedia talk pages, edit summaries, draft submissions, user pages and other project-specific contexts. Select for another venue only when an analogous editorial issue is relevant."
+policy:
+  allow_implicit_invocation: false

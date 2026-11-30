@@ -1,0 +1,6 @@
+interface:
+  display_name: Project update
+  short_description: Describe developments since the prior status point, their consequences, and any action needed from the
+    reader.
+policy:
+  allow_implicit_invocation: false

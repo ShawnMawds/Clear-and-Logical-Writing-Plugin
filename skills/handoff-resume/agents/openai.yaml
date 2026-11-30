@@ -1,0 +1,6 @@
+interface:
+  display_name: Resume my project
+  short_description: Help the same person return to an ongoing task. Restore the decision, its basis, and the first unresolved
+    step.
+policy:
+  allow_implicit_invocation: false

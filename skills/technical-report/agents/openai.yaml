@@ -1,0 +1,5 @@
+interface:
+  display_name: Technical report
+  short_description: Present a technical investigation, method, evidence, and conclusion for the intended audience.
+policy:
+  allow_implicit_invocation: false

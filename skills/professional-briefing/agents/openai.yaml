@@ -1,0 +1,6 @@
+interface:
+  display_name: Briefing note
+  short_description: Prepare a reader for an issue, conversation, or meeting, including decisions or uncertainties that reader
+    faces.
+policy:
+  allow_implicit_invocation: false

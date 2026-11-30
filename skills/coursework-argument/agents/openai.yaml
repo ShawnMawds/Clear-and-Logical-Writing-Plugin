@@ -1,0 +1,5 @@
+interface:
+  display_name: Argumentative paper
+  short_description: Develop a defensible position using the assigned material, reasons, and evidence.
+policy:
+  allow_implicit_invocation: false

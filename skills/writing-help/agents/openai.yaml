@@ -1,0 +1,5 @@
+interface:
+  display_name: Suite and category Help
+  short_description: Use when the user asks which skill does what, wants to browse a category, or asks how to combine options.
+policy:
+  allow_implicit_invocation: false

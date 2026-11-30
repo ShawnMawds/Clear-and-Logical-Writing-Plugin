@@ -1,0 +1,6 @@
+interface:
+  display_name: Chain of thought
+  short_description: Use when the reader wants to verify a conclusion, derivation, or proof through explicit premises and
+    deductions.
+policy:
+  allow_implicit_invocation: false

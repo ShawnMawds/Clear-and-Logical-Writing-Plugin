@@ -1,0 +1,5 @@
+interface:
+  display_name: Course reflection
+  short_description: Connect a supplied experience or text to a developed interpretation; retain the author's own perspective.
+policy:
+  allow_implicit_invocation: false

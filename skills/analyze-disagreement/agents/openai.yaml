@@ -1,0 +1,6 @@
+interface:
+  display_name: Analyze disagreement
+  short_description: Identify the exact disagreement and determine whether definitions, methods, evidence, or assumptions
+    account for it.
+policy:
+  allow_implicit_invocation: false

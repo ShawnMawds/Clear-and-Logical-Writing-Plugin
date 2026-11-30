@@ -1,0 +1,5 @@
+interface:
+  display_name: "Claims and sourcing"
+  short_description: "Use when the passage loses a material fact in revision or claims importance, influence, consensus, or public standing beyond the evidence."
+policy:
+  allow_implicit_invocation: false

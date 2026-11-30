@@ -1,0 +1,5 @@
+interface:
+  display_name: Introduction
+  short_description: Motivate the problem, identify what prior work leaves open, and state what the paper contributes.
+policy:
+  allow_implicit_invocation: false

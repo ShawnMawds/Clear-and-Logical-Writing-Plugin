@@ -1,0 +1,5 @@
+interface:
+  display_name: Research paper
+  short_description: Compose or plan an empirical, conceptual, or proof-based paper according to the contribution and venue.
+policy:
+  allow_implicit_invocation: false

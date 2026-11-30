@@ -1,0 +1,6 @@
+interface:
+  display_name: Critique only
+  short_description: Evaluate the text, locate the specific problem, and explain its effect on a reader. Leave authorship
+    of the replacement with the user.
+policy:
+  allow_implicit_invocation: false

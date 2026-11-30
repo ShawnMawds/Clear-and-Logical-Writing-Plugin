@@ -1,0 +1,5 @@
+interface:
+  display_name: Reference
+  short_description: Organize exact facts, options, terms, or parameters for lookup on a common basis.
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,28 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/writing.png",
+    "defaultPrompt": [
+      "Show me the writing and explanation skills and when to use them.",
+      "Explain a concept using one worked example at the level I specify.",
+      "Help me revise a passage while preserving my meaning and voice."
+    ],
+    "developerName": "Shawn Mawdsley",
+    "displayName": "Clear and Logical Writing",
+    "logo": "./assets/writing.png",
+    "longDescription": "Use one router to select explanations, decisions, project handoffs, source synthesis, practical instructions, document genres, and scoped revisions. Choose the audience, depth, length, and techniques in ordinary language. Ask Help about any category.",
+    "shortDescription": "Writing with context and logic"
+  },
+  "name": "clear-and-logical-writing",
+  "version": "0.5.4",
+  "description": "Select writing, explanation, and revision skills by the reader's goal. Keep context, precise language, and logical connections in the finished answer.",
+  "author": {
+    "name": "Shawn Mawdsley",
+    "email": "shawnmawdsleycollege@gmail.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

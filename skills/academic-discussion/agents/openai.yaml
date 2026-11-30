@@ -1,0 +1,6 @@
+interface:
+  display_name: Discussion
+  short_description: Interpret the findings in relation to the research question, competing explanations, prior work, and
+    limitations.
+policy:
+  allow_implicit_invocation: false

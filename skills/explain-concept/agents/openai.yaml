@@ -1,0 +1,5 @@
+interface:
+  display_name: Concept and prerequisites
+  short_description: Define a concept, its purpose, and the knowledge the reader needs before applying it.
+policy:
+  allow_implicit_invocation: false

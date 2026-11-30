@@ -1,0 +1,5 @@
+interface:
+  display_name: Formal notation
+  short_description: Translate between ordinary language and a mathematical or formal expression; identify each symbol's role.
+policy:
+  allow_implicit_invocation: false
